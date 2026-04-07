@@ -27,7 +27,7 @@ function App() {
               Ontdek bouwsets. Zoek op naam of setnummer en bekijk direct het
               overzicht.
             </p>
-            <p className="hero__zone">Zone Fire Mountain</p>
+            <p className="hero__zone">Zone: Fire Mountain</p>
           </div>
         </header>
 
