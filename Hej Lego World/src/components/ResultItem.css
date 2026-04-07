@@ -1,0 +1,70 @@
+.set-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 4px solid var(--line);
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 165, 0, 0.16), transparent 22%),
+    linear-gradient(180deg, #2c120f, #100806);
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.16);
+}
+
+.set-card__studs {
+  display: flex;
+  gap: 8px;
+  padding: 12px 12px 0;
+}
+
+.set-card__image-wrap {
+  aspect-ratio: 4 / 3;
+  margin: 10px 12px 0;
+  border: 4px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffcf8a, #ff8b3d);
+}
+
+.set-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.set-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 14px 16px;
+  color: #fff5eb;
+}
+
+.set-card__number {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 900;
+  color: #ffbf2f;
+}
+
+.set-card__title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.set-card__meta {
+  margin: 0;
+  color: #efc2ad;
+  font-weight: 700;
+}
+
+.set-card__button {
+  margin-top: 4px;
+  align-self: start;
+  padding: 10px 14px;
+  border: 3px solid var(--line);
+  border-radius: 14px;
+  background: linear-gradient(180deg, #ffe29a, #ffab26);
+  font-weight: 900;
+  cursor: pointer;
+}
